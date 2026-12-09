@@ -12,7 +12,7 @@ license = "MIT"
 skipDirs = @[]
 
 requires "nim >= 2.2.0",
-  "libp2p#25f728a9aa3b50732598794ff4f6f6dc8e233188",
+  "libp2p#5a46fe58cf87f700541a657bcaf55891733a4234",
   "chronos == 4.2.2",
   "lsquic == 0.11.3",
-  "https://github.com/vacp2p/nim-boringssl == 0.0.14"
+  "https://github.com/vacp2p/nim-boringssl == 0.0.17"

@@ -291,15 +291,15 @@
       }
     },
     "boringssl": {
-      "version": "0.0.14",
-      "vcsRevision": "a57b97f5ba45353a1a38c81b4f5e6f537469a63e",
+      "version": "0.0.17",
+      "vcsRevision": "f01306e54d9cc6d5c61c937a58bc804a762e1571",
       "url": "https://github.com/vacp2p/nim-boringssl",
       "downloadMethod": "git",
       "dependencies": [
         "nim"
       ],
       "checksums": {
-        "sha1": "a3e25afd96fc983d7d6eef29a319c35bf540c182"
+        "sha1": "f97386b229b0dec8df2913f75143e49f90bebd00"
       }
     },
     "lsquic": {
@@ -321,8 +321,8 @@
       }
     },
     "libp2p": {
-      "version": "2.5.0",
-      "vcsRevision": "25f728a9aa3b50732598794ff4f6f6dc8e233188",
+      "version": "2.5.1",
+      "vcsRevision": "5a46fe58cf87f700541a657bcaf55891733a4234",
       "url": "https://github.com/vacp2p/nim-libp2p",
       "downloadMethod": "git",
       "dependencies": [
@@ -344,7 +344,7 @@
         "libplum"
       ],
       "checksums": {
-        "sha1": "9267430e191577d57c243e2cd1c1066b0124edb2"
+        "sha1": "64fea77f7d93f6872223c4e1a147e677c2a8999d"
       }
     }
   },
